@@ -1,0 +1,14 @@
+{
+  "name": "gestion-kiosco",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm --workspace client run dev; npm --workspace server run dev",
+    "build": "npm --workspace client run build; npm --workspace server run build",
+    "start": "npm --workspace server run start"
+  }
+}
